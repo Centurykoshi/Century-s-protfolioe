@@ -1,16 +1,18 @@
 # Koshi’s Portfolio
 
-An early, static portfolio by Piyush Yadav. Its main feature is a typewriter introduction that reveals a screenshot of a digital painting in progress.
+A small portfolio by Piyush Yadav. The Home page tells a short story with a typewriter introduction and a digital painting in progress. Projects gives you a way to explore Piyush’s web work.
 
 ## Take the tour
 
-![Local portfolio screenshot: Home (1), the animated introduction (2), and Projects (3).](docs/images/guide.jpg)
+From the landing page, choose **Meet Piyush** to see the intro and artwork. If reduced motion is enabled, the full introduction appears right away. Choose **Projects** to see the projects below.
 
-1. **Open Home.** Start at `index.html` and choose **Home** to reach the introduction.
-2. **Watch the introduction.** The text appears a character at a time. When it finishes, the artwork fades in below it. The browser may block the optional typing sound until you interact with the page.
-3. **Explore the navigation.** **Projects** opens a separate page, but does not list projects yet. **Passion** is a placeholder: the linked page is not included.
+![Local Projects page: active Projects tab (1), Time Manager link (2), and Cenno Blog link (3).](docs/images/guide.jpg)
 
-This screenshot is from a local Chromium run of the checked-in site. The red numbers are guide annotations.
+1. **Find your way around.** The highlighted Projects link shows where you are. Choose **Home** in the same navigation to return to the introduction.
+2. **See Time Manager’s code.** The Time Manager card links to the public source for the focus timer and to-do app.
+3. **Visit Cenno Blog.** The Cenno Blog card opens the live blog and art portfolio.
+
+This screenshot is from a local Chromium run. The red numbers are guide annotations.
 
 ## Run locally
 
